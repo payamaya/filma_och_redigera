@@ -4,6 +4,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Laboration 3.2 i kursen Grafisk design för webb: En responsiv webbsida med en webboptimerad videobakgrund i HTML5 (WebM och MP4) och CSS.">
+  <link rel="shortcut icon" href="/assets/favicon.ico" type="image/x-icon">
   <link rel="stylesheet" href="css/style.css">
   <title>Filma och redigera - Moment 3.2</title>
 </head>
@@ -11,7 +14,9 @@
 <body>
   <header class="header">
     <nav class="nav">
-      <span><a class="logo" href="index.html">Film för Webb</a></span><span class="nav-link_span">
+
+      <a class="logo" href="index.html"><img class="logo-icon" src="/assets/logo.png" alt="logo för hemsidan"></a>
+      <span class="nav-link_span">
         <a href="index.html">Filma och Redigera</a><a href="video-bakgrund.html">Video
           Bakgrund</a>
       </span>
@@ -30,13 +35,52 @@
       <!-- <div class="video-overlay"></div> -->
 
       <section class="video-content">
-
         <h1>Videobakgrund (Moment 3.2)</h1>
-        <p>En webboptimerad timelapse-video inspelad med Google Pixel (24 fps) och monterad på balkongen med grip
-          head,
-          Pelican gaffer grip och Matthellini clamp.</p>
-
+        <p>Videon filmades i mörkerläge med en Google Pixel vid en liten sjö med en bro där bilar passerar.</p>
+        <p>Motivet
+          valdes för
+          rörelsen i trafiken och ljusets speglingar i vattnet, och filmen används nu som en stämningsskapande bakgrund
+          till
+          sidan.</p>
       </section>
+
+    </section>
+    <section class="tech-sektion">
+      <h2>Tekniken bakom videobakgrunden</h2>
+
+      <article>
+        <h3>Infogning med HTML</h3>
+        <p>Filmen infogas med HTML-elementet <code>&lt;video&gt;</code> och två <code>&lt;source&gt;</code>-taggar för
+          att
+          ge webbläsaren både WebM och MP4 att välja mellan. Attributet <code>autoplay</code> startar uppspelningen
+          automatiskt, medan <code>muted</code> gör videon ljudlös och möjliggör automatisk uppspelning i moderna
+          webbläsare. <code>loop</code> gör att filmen upprepas och <code>playsinline</code> gör att den spelas direkt i
+          sidan i stället för att öppnas i helskärmsläge på mobila enheter.</p>
+      </article>
+
+      <article>
+        <h3>Placering med CSS</h3>
+        <p>Videon placeras bakom sidans innehåll med absolut positionering och fyller hela bakgrundsytan. Egenskapen
+          <code>object-fit: cover</code> behåller videons proportioner men beskär vid behov dess kanter för att fylla
+          ytan.
+          Ett mörkt, halvtransparent färglager samt textskugga används mellan videon och texten för att förbättra
+          kontrasten
+          och göra innehållet lättare att läsa.
+        </p>
+      </article>
+
+      <h2>Format och filstorlek</h2>
+
+      <article>
+        <h3>En film anpassad för webben</h3>
+        <p>Originalfilmen spelades in handhållet i mörkerläge i 30 bildrutor per sekund med stöd mot en stolpe vid
+          vattnet
+          för att hålla kameran stabil. Filmen redigerades och komprimerades därefter i HandBrake och exporterades i två
+          webboptimerade format: <strong>WebM</strong> och <strong>MP4 (H.264)</strong> i 30 fps. Den färdiga videon är
+          cirka <strong>[X] sekunder</strong> lång med en filstorlek på cirka <strong>[X] MB</strong>. Ljudspåret togs
+          bort
+          helt eftersom filmen används som en dekorativ bakgrund och för att hålla nere filstorleken.</p>
+      </article>
     </section>
 
   </main>
