@@ -97,6 +97,14 @@ article h3 {
   max-width: 40ch;
   justify-content: center;
 }
+.sektion-fragor h2,
+article h3 {
+  display: flex;
+  width: 100%;
+  padding-block: var(--avstand-md);
+  max-width: 40ch;
+  justify-content: center;
+}
 .video-embed {
   width: 100%;
   max-width: 800px;
@@ -163,7 +171,7 @@ article h3 {
 }
 
 .tech-sektion h2 {
-  padding-block: var(--avstand-l) var(--avstand-md);
+  padding-block: var(--avstand-xl) var(--avstand-md);
 }
 /* FOOTER */
 footer {
